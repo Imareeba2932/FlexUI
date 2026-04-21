@@ -1,3 +1,4 @@
+README.md
 setup.py
 flexui/__init__.py
 flexui.egg-info/PKG-INFO
@@ -12,6 +13,8 @@ flexui/library/cli/cli.py
 flexui/library/components/__init__.py
 flexui/library/components/base.py
 flexui/library/components/button.py
+flexui/library/components/card.py
+flexui/library/components/input.py
 flexui/library/components/text.py
 flexui/library/core/__init__.py
 flexui/library/core/engine.py
