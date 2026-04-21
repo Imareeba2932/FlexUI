@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Installation - FlexUI{% endblock %}
+
+{% block content %}
+<h1>Installation</h1>
+<p>To start using FlexUI in your projects, simply install it using the editable mode. This allows you to use the library
+    globally across your local system and updates the library instantly when you modify the core code.</p>
+
+<section>
+    <h2>Step 1: Download & Enter Directory</h2>
+    <p>Ensure you are in the root directory where the <code>setup.py</code> file is located.</p>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre>cd "D:\Major Projects2025\FlexUI"</pre>
+    </div>
+</section>
+
+<section>
+    <h2>Step 2: Install via PIP</h2>
+    <p>Execute the following command to install the library. The <code>-e</code> flag stands for "editable", which links
+        the library to your current folder.</p>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre>pip install -e .</pre>
+    </div>
+</section>
+
+<section>
+    <h2>Step 3: Verification</h2>
+    <p>Try importing it in a python terminal to verify the successful installation.</p>
+    <div class="code-container">
+        <pre>python -c "import flexui; print('Ready to build!')"</pre>
+    </div>
+</section>
+{% endblock %}

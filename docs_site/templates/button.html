@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}Button Component - FlexUI{% endblock %}
+
+{% block content %}
+<h1>Button Component</h1>
+<p>The Button is a foundation element of any UI. In FlexUI, buttons are designed with professional spacing, subtle
+    shadows, and smooth transitions.</p>
+
+<section>
+    <h2>Example Usage</h2>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre>import flexui
+
+flexui.Button("Primary Button", variant="primary")
+flexui.Button("Delete Action", variant="danger")
+flexui.Button("Success Button", variant="success")
+flexui.Button("Custom Color", color="#8b5cf6")</pre>
+    </div>
+</section>
+
+<section>
+    <h2>Properties Table</h2>
+    <table class="property-table">
+        <thead>
+            <tr>
+                <th>Property</th>
+                <th>Type</th>
+                <th>Default</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>label</td>
+                <td>string</td>
+                <td>-</td>
+                <td>The visible text inside the button.</td>
+            </tr>
+            <tr>
+                <td>variant</td>
+                <td>string</td>
+                <td>primary</td>
+                <td>primary, secondary, danger, success, or outline.</td>
+            </tr>
+            <tr>
+                <td>color</td>
+                <td>hex</td>
+                <td>None</td>
+                <td>Overrides the variant with a custom background color.</td>
+            </tr>
+            <tr>
+                <td>disabled</td>
+                <td>boolean</td>
+                <td>False</td>
+                <td>If true, the button becomes unclickable.</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Look & Feel</h2>
+    <div class="example-box">
+        <p style="font-size: 0.8rem; color: #999; margin-bottom: 0.5rem;">Visual preview (Simulated):</p>
+        <button
+            style="background: #3b82f6; color: white; padding: 10px 20px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; margin-right: 10px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">Primary
+            Button</button>
+        <button
+            style="background: #ef4444; color: white; padding: 10px 20px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; margin-right: 10px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">Danger
+            Button</button>
+        <button
+            style="background: #10b981; color: white; padding: 10px 20px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; margin-right: 10px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">Success
+            Button</button>
+    </div>
+</section>
+{% endblock %}

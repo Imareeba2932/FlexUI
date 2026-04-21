@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Getting Started - FlexUI{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <span
+        style="display: inline-block; background: var(--primary-light); color: var(--primary); padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem;">Version
+        0.1.0 Alpha</span>
+    <h1>The Modern Python <br><span style="color: var(--primary);">UI Library</span></h1>
+    <p style="font-size: 1.25rem; color: var(--text-muted); line-height: 1.6;">Build stunning, responsive, and
+        customizable user interfaces using only Python. Simple like Streamlit, elegant like React.</p>
+</section>
+
+<section id="getting-started">
+    <h2>🚀 Quick Start</h2>
+    <p>Creating your first app is incredibly easy. Just import the library, define your components, and call the render
+        function.</p>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre>import flexui
+
+# 1. Set Page Metadata
+flexui.title("Welcome App")
+
+# 2. Add Components
+flexui.Text("Hello World!", size="h1", bold=True)
+flexui.Button("Get Started", variant="primary")
+
+# 3. Launch App
+if __name__ == "__main__":
+    flexui.render()</pre>
+    </div>
+</section>
+{% endblock %}

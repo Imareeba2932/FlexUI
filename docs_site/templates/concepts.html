@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Core Concepts - FlexUI{% endblock %}
+
+{% block content %}
+<h1>Core Concepts</h1>
+<p>FlexUI follows a simple <strong>Waiter-Chef-Delivery</strong> architecture. This design pattern makes it easy to add
+    new UI components while keeping the rendering logic separate.</p>
+
+<section>
+    <h2>1. The Engine (The Waiter)</h2>
+    <p>The Engine is a <strong>Singleton</strong>. Its job is to take your orders (UI components) and store them in a
+        list. It knows exactly what you want on your screen.</p>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre># Inside core/engine.py
+class FlexUI:
+    def add_component(self, type, props, content):
+        self.components.append({...})</pre>
+    </div>
+</section>
+
+<section>
+    <h2>2. The Renderer (The Chef)</h2>
+    <p>The Renderer is the "Cook". It takes the raw data list from the Engine and cooks it into beautiful HTML and CSS
+        code that a browser can understand.</p>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre># Inside server/renderer.py
+class HTMLRenderer:
+    def render_page(self, title, components):
+        # Convert list to HTML string
+        return f"&lt;html&gt;...&lt;/html&gt;"</pre>
+    </div>
+</section>
+
+<section>
+    <h2>3. The Server (The Delivery)</h2>
+    <p>The Server uses a lightweight <strong>Flask</strong> backend. It waits for the browser to request
+        <code>http://localhost:5000</code> and delivers the HTML cooked by the Renderer.</p>
+</section>
+{% endblock %}

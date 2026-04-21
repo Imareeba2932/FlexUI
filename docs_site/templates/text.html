@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block title %}Text Component - FlexUI{% endblock %}
+
+{% block content %}
+<h1>Text Component</h1>
+<p>The Text component is used to display headings, paragraphs, and labels. It supports various sizes, weight, and custom
+    styling.</p>
+
+<section>
+    <h2>Example Usage</h2>
+    <div class="code-container">
+        <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <pre>import flexui
+
+flexui.Text("Main Heading", size="h1", bold=True)
+flexui.Text("Sub Heading", size="h2")
+flexui.Text("Standard Paragraph", size="p")
+flexui.Text("Center Aligned Text", align="center")
+flexui.Text("Center Aligned Text", italic=True)
+flexui.Text("Gray Caption", size="small", color="gray")</pre>
+    </div>
+</section>
+
+<section>
+    <h2>Properties Table</h2>
+    <table class="property-table">
+        <thead>
+            <tr>
+                <th>Property</th>
+                <th>Type</th>
+                <th>Default</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>content</td>
+                <td>string</td>
+                <td>-</td>
+                <td>The visible text on the page.</td>
+            </tr>
+            <tr>
+                <td>size</td>
+                <td>string</td>
+                <td>p</td>
+                <td>h1, h2, h3, h4, h5, h6, p, or small.</td>
+            </tr>
+            <tr>
+                <td>color</td>
+                <td>hex</td>
+                <td>None</td>
+                <td>The text color (e.g. #ff0000, "blue").</td>
+            </tr>
+            <tr>
+                <td>bold</td>
+                <td>boolean</td>
+                <td>False</td>
+                <td>If true, the text will be bold.</td>
+            </tr>
+            <tr>
+                <td>italic</td>
+                <td>boolean</td>
+                <td>False</td>
+                <td>If true, the text will be italic.</td>
+            </tr>
+            <tr>
+                <td>align</td>
+                <td>string</td>
+                <td>left</td>
+                <td>left, center, right, or justify.</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Visual Preview</h2>
+    <div class="example-box">
+        <h1 style="color: var(--primary); margin-bottom: 0.5rem; font-size: 2.5rem; font-weight: 800;">Main Heading (h1)
+        </h1>
+        <h2 style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.8rem; font-weight: 700;">Sub Heading (h2)
+        </h2>
+        <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.6;">Standard text paragraph with smooth
+            letter spacing and professional typography.</p>
+    </div>
+</section>
+{% endblock %}

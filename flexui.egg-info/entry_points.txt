@@ -1,0 +1,2 @@
+[console_scripts]
+flexui = flexui.library.cli.cli:cli
